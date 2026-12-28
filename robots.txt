@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mythicglazierpassage.github.io/beautiful-light-optimization-tool-network-lat/sitemap.xml
